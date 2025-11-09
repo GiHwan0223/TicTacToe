@@ -1,0 +1,22 @@
+/* Board styles */
+.board {
+  display: grid;
+  gap: 0.5rem;
+  margin: 2rem auto;
+  width: fit-content;
+}
+
+.board-3x3 {
+  grid-template-columns: repeat(3, 100px);
+  grid-template-rows: repeat(3, 100px);
+}
+
+.board-4x4 {
+  grid-template-columns: repeat(4, 80px);
+  grid-template-rows: repeat(4, 80px);
+}
+
+.board-5x5 {
+  grid-template-columns: repeat(5, 70px);
+  grid-template-rows: repeat(5, 70px);
+}

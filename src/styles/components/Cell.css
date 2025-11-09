@@ -1,0 +1,20 @@
+/* Cell styles */
+.cell {
+  background-color: #fff;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  font-size: 2rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.cell:hover:not(:disabled) {
+  background-color: #f0f0f0;
+  border-color: #999;
+  transform: scale(1.05);
+}
+
+.cell:disabled {
+  cursor: not-allowed;
+}
